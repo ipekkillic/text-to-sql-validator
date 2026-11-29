@@ -1,0 +1,4 @@
+sqlglot>=30
+pytest>=8
+# optional, for PostgresSandbox:
+# psycopg[binary]>=3.1

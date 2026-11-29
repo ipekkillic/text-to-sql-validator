@@ -1,0 +1,83 @@
+{
+  "_comment": "Mock e-commerce schema used until role 2 delivers the real one.",
+  "tables": {
+    "customers": {
+      "columns": {
+        "customer_id": "INTEGER",
+        "first_name": "TEXT",
+        "last_name": "TEXT",
+        "email": "TEXT",
+        "city": "TEXT",
+        "created_at": "TIMESTAMP"
+      },
+      "rows": [
+        [1, "Ayse", "Yilmaz", "ayse@example.com", "Istanbul", "2026-01-10 10:00:00"],
+        [2, "Mehmet", "Kaya", "mehmet@example.com", "Ankara", "2026-02-15 12:30:00"],
+        [3, "Zeynep", "Demir", "zeynep@example.com", "Izmir", "2026-03-20 09:15:00"],
+        [4, "Can", "Celik", "can@example.com", "Istanbul", "2026-05-05 17:45:00"]
+      ]
+    },
+    "categories": {
+      "columns": {
+        "category_id": "INTEGER",
+        "name": "TEXT"
+      },
+      "rows": [
+        [1, "Electronics"],
+        [2, "Books"],
+        [3, "Clothing"]
+      ]
+    },
+    "products": {
+      "columns": {
+        "product_id": "INTEGER",
+        "name": "TEXT",
+        "category_id": "INTEGER",
+        "price": "NUMERIC",
+        "stock": "INTEGER"
+      },
+      "rows": [
+        [1, "Laptop", 1, 25000.0, 10],
+        [2, "Headphones", 1, 1500.0, 50],
+        [3, "Novel", 2, 250.0, 100],
+        [4, "Textbook", 2, 600.0, 30],
+        [5, "T-Shirt", 3, 300.0, 80],
+        [6, "Jacket", 3, 1800.0, 20]
+      ]
+    },
+    "orders": {
+      "columns": {
+        "order_id": "INTEGER",
+        "customer_id": "INTEGER",
+        "order_date": "TIMESTAMP",
+        "status": "TEXT"
+      },
+      "rows": [
+        [1, 1, "2026-10-02 14:00:00", "delivered"],
+        [2, 2, "2026-10-15 11:20:00", "delivered"],
+        [3, 1, "2026-11-03 16:40:00", "shipped"],
+        [4, 3, "2026-11-10 09:05:00", "delivered"],
+        [5, 4, "2026-11-20 20:10:00", "pending"]
+      ]
+    },
+    "order_items": {
+      "columns": {
+        "order_item_id": "INTEGER",
+        "order_id": "INTEGER",
+        "product_id": "INTEGER",
+        "quantity": "INTEGER",
+        "unit_price": "NUMERIC"
+      },
+      "rows": [
+        [1, 1, 1, 1, 25000.0],
+        [2, 1, 2, 2, 1500.0],
+        [3, 2, 3, 3, 250.0],
+        [4, 3, 5, 4, 300.0],
+        [5, 3, 3, 1, 250.0],
+        [6, 4, 6, 1, 1800.0],
+        [7, 4, 2, 1, 1500.0],
+        [8, 5, 4, 2, 600.0]
+      ]
+    }
+  }
+}

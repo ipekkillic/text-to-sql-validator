@@ -1,0 +1,14 @@
+[project]
+name = "sql-guard"
+version = "0.1.0"
+description = "Role 3: SQL validation and sandbox module for the COME381 Text-to-SQL project"
+requires-python = ">=3.10"
+dependencies = ["sqlglot>=30"]
+
+[project.optional-dependencies]
+postgres = ["psycopg[binary]>=3.1"]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
